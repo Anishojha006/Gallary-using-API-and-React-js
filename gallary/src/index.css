@@ -1,0 +1,54 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+}
+.main{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content:center;
+  width: 100v;
+  height: 100%;
+  padding: 2rem;
+}
+.main h1{
+  text-align: center;
+  text-decoration: underline;
+  
+}
+.componenet{
+  display: flex;
+  flex-wrap: wrap;
+}
+.card{
+  height:20vw;
+  width: 20vw;  
+  margin: 1vw;
+  border-radius: 0.3vw;
+  overflow: hidden;
+  backdrop-filter: blur(50px);
+  transition: all linear 0.2s;
+}
+.card img{
+  object-fit: cover;
+  object-position: center;
+  width: 96%;
+  height: 96%;
+  border-radius: 0.3vw;
+}
+.expanded {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 110vw;
+  height: 110vh;
+  z-index: 99;
+}
